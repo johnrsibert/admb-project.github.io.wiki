@@ -1,12 +1,15 @@
-This is what I had to do to get jekyll to serve the page using [Jeckyll Quick Start guide](https://jekyllrb.com/) The first issue was a bunch of conflicts with ruby versions and various dependencies. So I downloaded ruby-2.3 and built from source. Not to difficult.
+After a lot of messing around it became clear that jekyll is not compatible with the latest release of ruby or with the version installed on my computer, running linux mint. So I downloaded ruby-2.3 and built from source. Not to difficult. This is what I had to do to get jekyll to serve the page following the 5 steps at [Jeckyll Quick Start guide](https://jekyllrb.com/) 
 
-`$ uname -a`
-`Linux kihikihi 3.13.0-37-generic #64-Ubuntu SMP Mon Sep 22 21:28:38 UTC 2014 x86_64 x86_64 x86_64 GNU/Linux`
+1. $ gem install jekyll bundler
+1. $ jekyll new my-awesome-site
+1. $ cd my-awesome-site
+1. my-awesome-site $ bundle exec jekyll serve
+1. => Now browse to http://localhost:4000
 
-
+Each step produced a bunch of errors for which google searches provided answers
 ***
 
-
+    Step 1
     $ gem install jekyll bundler
     ERROR:  While executing gem ... (Gem::FilePermissionError)
         You don't have write permissions for the /usr/local/lib/ruby/gems/2.3.0 directory.
@@ -16,7 +19,7 @@ This is what I had to do to get jekyll to serve the page using [Jeckyll Quick St
         no implicit conversion of nil into String
     
     
-     sudo gem update
+    $ sudo gem update
     Updating installed gems
     Updating bigdecimal
     Fetching: bigdecimal-1.3.2.gem (100%)
@@ -487,6 +490,9 @@ This is what I had to do to get jekyll to serve the page using [Jeckyll Quick St
     Installing ri documentation for bundler-1.14.6
     Done installing documentation for bundler after 4 seconds
     16 gems installed
+
+    Finally, success.
+    Step 2
     
     $ jekyll new admb-project.github.io
               Conflict: /home/jsibert/Projects/admb/admb-project.github.io exists and is not empty.
@@ -519,7 +525,11 @@ This is what I had to do to get jekyll to serve the page using [Jeckyll Quick St
       Bundler: Use `bundle show [gemname]` to see where a bundled gem is installed.
     New jekyll site installed in /home/jsibert/Projects/admb/admb-project.github.io.
     
+    No issues apparently.
+    Step 3
     $ cd admb-project.github.io/
+
+    Step 4
     $ bundle exec jekyll serve
     Configuration file: /home/jsibert/Projects/admb/admb-project.github.io/_config.yml
     Configuration file: /home/jsibert/Projects/admb/admb-project.github.io/_config.yml
@@ -534,5 +544,5 @@ This is what I had to do to get jekyll to serve the page using [Jeckyll Quick St
         Server address: http://127.0.0.1:4000/
       Server running... press ctrl-c to stop.
     
-    
+     Step 5. copy and paste http://127.0.0.1:4000/ into your browser address bar
     
