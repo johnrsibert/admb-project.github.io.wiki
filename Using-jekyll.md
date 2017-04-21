@@ -1,4 +1,4 @@
-After a lot of messing around it became clear that jekyll is not compatible with the latest release of ruby or with the version installed on my computer, running linux mint. So I downloaded ruby-2.3 and built from source. Not to difficult. This is what I had to do to get jekyll to serve the page following the 5 steps at [Jeckyll Quick Start guide](https://jekyllrb.com/) 
+After a lot of messing around it became clear that jekyll is not compatible with the latest release of ruby or with the version installed on my computer, running linux mint. So I downloaded [ruby-2.3.0](https://cache.ruby-lang.org/pub/ruby/2.3/ruby-2.3.0.tar.gz) and built from source. Not to difficult. This is what I had to do to get jekyll to serve the page following the 5 steps at [Jeckyll Quick Start guide](https://jekyllrb.com/) 
 
 1. $ gem install jekyll bundler
 1. $ jekyll new my-awesome-site
