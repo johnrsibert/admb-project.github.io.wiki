@@ -5,6 +5,7 @@ After a lot of messing around it became clear that jekyll is not compatible with
 1. $ cd my-awesome-site
 1. my-awesome-site $ bundle exec jekyll serve
 1. => Now browse to http://localhost:4000
+1. Oh yeah. You also need apache or similar to browse your local host
 
 Each step produced a bunch of errors for which google searches provided answers
 ***
